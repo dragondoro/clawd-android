@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Clawd</string>
+    <string name="pet_notification_channel">Clawd pet</string>
+    <string name="pet_notification_title">Clawd is hanging out</string>
+    <string name="pet_notification_text">Tap to open settings or stop the pet.</string>
+    <string name="stop_pet">Stop pet</string>
+</resources>
